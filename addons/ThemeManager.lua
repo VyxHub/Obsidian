@@ -59,7 +59,7 @@ local ThemeManager = {
     BuiltInThemes = {
         ["Default"] = {
             1,
-            { FontColor = "f3f3ee", MainColor = "1e1e1e", AccentColor = "b7f34a", BackgroundColor = "151515", OutlineColor = "303030", BackgroundImage = "" },
+            { FontColor = "f3f3ee", MainColor = "1e1e1e", AccentColor = "a90aff", BackgroundColor = "151515", OutlineColor = "303030", BackgroundImage = "" },
         },
         ["Classic"] = {
             2,
